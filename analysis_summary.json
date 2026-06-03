@@ -1,0 +1,738 @@
+{
+  "project_type": "Legacy Qt/C++ desktop accounting system",
+  "analyzed_extensions": [
+    ".cpp",
+    ".h",
+    ".ui"
+  ],
+  "files": [
+    "src/acchart.cpp",
+    "src/acchart.h",
+    "src/acchartfrm.cpp",
+    "src/acchartfrm.h",
+    "src/acchartfrm.ui",
+    "src/branchcode.cpp",
+    "src/branchcode.h",
+    "src/classificationcode.cpp",
+    "src/classificationcode.h",
+    "src/classifications.cpp",
+    "src/classifications.h",
+    "src/classifications.ui",
+    "src/clsuserpermissions.cpp",
+    "src/clsuserpermissions.h",
+    "src/costcentercode.cpp",
+    "src/costcentercode.h",
+    "src/costcenterfrm.cpp",
+    "src/costcenterfrm.h",
+    "src/costcenterfrm.ui",
+    "src/costcenterui.cpp",
+    "src/costcenterui.h",
+    "src/costcenterui.ui",
+    "src/dwsystem.cpp",
+    "src/dwsystem.h",
+    "src/ecslib.cpp",
+    "src/ecslib.h",
+    "src/ecsutility.cpp",
+    "src/ecsutility.h",
+    "src/encryption.cpp",
+    "src/encryption.h",
+    "src/entity.cpp",
+    "src/entity.h",
+    "src/entityfrm.cpp",
+    "src/entityfrm.h",
+    "src/entityfrm.ui",
+    "src/main.cpp",
+    "src/mainwindow.cpp",
+    "src/mainwindow.h",
+    "src/mainwindow.ui",
+    "src/structures.h",
+    "src/userpermissions.cpp",
+    "src/userpermissions.h"
+  ],
+  "metrics": {
+    "source_files": 42,
+    "dependencies": 30,
+    "graph_edges": 26,
+    "dependency_type_counts": {
+      "module_pair": 23,
+      "include": 6,
+      "class_usage": 1
+    },
+    "file_coupling": [
+      {
+        "file": "src/mainwindow.h",
+        "in_degree": 2,
+        "out_degree": 1,
+        "total_degree": 3
+      },
+      {
+        "file": "src/acchartfrm.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/classifications.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/costcenterfrm.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/costcenterui.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/dwsystem.h",
+        "in_degree": 2,
+        "out_degree": 0,
+        "total_degree": 2
+      },
+      {
+        "file": "src/ecslib.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/encryption.h",
+        "in_degree": 2,
+        "out_degree": 0,
+        "total_degree": 2
+      },
+      {
+        "file": "src/entityfrm.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/userpermissions.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/acchart.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/acchart.h",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/acchartfrm.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/acchartfrm.ui",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/branchcode.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/branchcode.h",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/classificationcode.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/classificationcode.h",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/classifications.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/classifications.ui",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/clsuserpermissions.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/clsuserpermissions.h",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/costcentercode.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/costcentercode.h",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/costcenterfrm.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/costcenterfrm.ui",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/costcenterui.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/costcenterui.ui",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/dwsystem.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/ecslib.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/ecsutility.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/ecsutility.h",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/encryption.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/entity.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/entity.h",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/entityfrm.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/entityfrm.ui",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/main.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/mainwindow.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/mainwindow.ui",
+        "in_degree": 1,
+        "out_degree": 0,
+        "total_degree": 1
+      },
+      {
+        "file": "src/userpermissions.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/structures.h",
+        "in_degree": 0,
+        "out_degree": 0,
+        "total_degree": 0
+      }
+    ],
+    "most_connected_files": [
+      {
+        "file": "src/mainwindow.h",
+        "in_degree": 2,
+        "out_degree": 1,
+        "total_degree": 3
+      },
+      {
+        "file": "src/acchartfrm.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/classifications.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/costcenterfrm.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/costcenterui.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/dwsystem.h",
+        "in_degree": 2,
+        "out_degree": 0,
+        "total_degree": 2
+      },
+      {
+        "file": "src/ecslib.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/encryption.h",
+        "in_degree": 2,
+        "out_degree": 0,
+        "total_degree": 2
+      },
+      {
+        "file": "src/entityfrm.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/userpermissions.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      }
+    ],
+    "highest_coupling_files": [
+      {
+        "file": "src/acchart.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/acchartfrm.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/acchartfrm.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/branchcode.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/classificationcode.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/classifications.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/classifications.h",
+        "in_degree": 1,
+        "out_degree": 1,
+        "total_degree": 2
+      },
+      {
+        "file": "src/clsuserpermissions.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/costcentercode.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      },
+      {
+        "file": "src/costcenterfrm.cpp",
+        "in_degree": 0,
+        "out_degree": 1,
+        "total_degree": 1
+      }
+    ],
+    "weakly_connected_components": 16,
+    "cycles": []
+  },
+  "file_summaries": [
+    {
+      "file": "src/acchart.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/acchart.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/acchartfrm.cpp",
+      "role": "Form controller or dialog module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/acchartfrm.h",
+      "role": "Form controller or dialog module",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/acchartfrm.ui",
+      "role": "Qt Designer user interface definition",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/branchcode.cpp",
+      "role": "Business logic or data access helper",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/branchcode.h",
+      "role": "Business logic or data access helper",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/classificationcode.cpp",
+      "role": "Business logic or data access helper",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/classificationcode.h",
+      "role": "Business logic or data access helper",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/classifications.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/classifications.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/classifications.ui",
+      "role": "Qt Designer user interface definition",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/clsuserpermissions.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/clsuserpermissions.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/costcentercode.cpp",
+      "role": "Business logic or data access helper",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/costcentercode.h",
+      "role": "Business logic or data access helper",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/costcenterfrm.cpp",
+      "role": "Form controller or dialog module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/costcenterfrm.h",
+      "role": "Form controller or dialog module",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/costcenterfrm.ui",
+      "role": "Qt Designer user interface definition",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/costcenterui.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/costcenterui.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/costcenterui.ui",
+      "role": "Qt Designer user interface definition",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/dwsystem.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/dwsystem.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 2,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/ecslib.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/ecslib.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/ecsutility.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/ecsutility.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/encryption.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/encryption.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 2,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/entity.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/entity.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/entityfrm.cpp",
+      "role": "Form controller or dialog module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/entityfrm.h",
+      "role": "Form controller or dialog module",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/entityfrm.ui",
+      "role": "Qt Designer user interface definition",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/main.cpp",
+      "role": "Application entry point",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/mainwindow.cpp",
+      "role": "Main application window or primary UI coordinator",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/mainwindow.h",
+      "role": "Main application window or primary UI coordinator",
+      "incoming_dependencies": 2,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/mainwindow.ui",
+      "role": "Qt Designer user interface definition",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/structures.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 0,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/userpermissions.cpp",
+      "role": "C++ implementation module",
+      "incoming_dependencies": 0,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    },
+    {
+      "file": "src/userpermissions.h",
+      "role": "Header file defining interfaces, classes, or shared structures",
+      "incoming_dependencies": 1,
+      "outgoing_dependencies": 1,
+      "coupling_level": "low"
+    }
+  ]
+}

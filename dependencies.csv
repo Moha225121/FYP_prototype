@@ -1,0 +1,31 @@
+source,target,dependency_type,symbol,evidence
+src/acchart.cpp,src/acchart.h,module_pair,matching_header,matching .cpp/.h module names
+src/acchartfrm.cpp,src/acchartfrm.h,module_pair,matching_header,matching .cpp/.h module names
+src/acchartfrm.h,src/acchartfrm.ui,module_pair,matching_ui,matching .h/.ui Qt form names
+src/branchcode.cpp,src/branchcode.h,include,branchcode.h,"#include ""branchcode.h"""
+src/branchcode.cpp,src/branchcode.h,module_pair,matching_header,matching .cpp/.h module names
+src/classificationcode.cpp,src/classificationcode.h,module_pair,matching_header,matching .cpp/.h module names
+src/classifications.cpp,src/classifications.h,module_pair,matching_header,matching .cpp/.h module names
+src/classifications.h,src/classifications.ui,module_pair,matching_ui,matching .h/.ui Qt form names
+src/clsuserpermissions.cpp,src/clsuserpermissions.h,include,clsuserpermissions.h,"#include ""clsuserpermissions.h"""
+src/clsuserpermissions.cpp,src/clsuserpermissions.h,module_pair,matching_header,matching .cpp/.h module names
+src/costcentercode.cpp,src/costcentercode.h,module_pair,matching_header,matching .cpp/.h module names
+src/costcenterfrm.cpp,src/costcenterfrm.h,module_pair,matching_header,matching .cpp/.h module names
+src/costcenterfrm.h,src/costcenterfrm.ui,module_pair,matching_ui,matching .h/.ui Qt form names
+src/costcenterui.cpp,src/costcenterui.h,module_pair,matching_header,matching .cpp/.h module names
+src/costcenterui.h,src/costcenterui.ui,module_pair,matching_ui,matching .h/.ui Qt form names
+src/dwsystem.cpp,src/dwsystem.h,module_pair,matching_header,matching .cpp/.h module names
+src/ecslib.cpp,src/ecslib.h,module_pair,matching_header,matching .cpp/.h module names
+src/ecslib.h,src/encryption.h,class_usage,Encryption,Encryption encryption;
+src/ecslib.h,src/encryption.h,include,encryption.h,"#include ""encryption.h"""
+src/ecsutility.cpp,src/ecsutility.h,module_pair,matching_header,matching .cpp/.h module names
+src/encryption.cpp,src/encryption.h,module_pair,matching_header,matching .cpp/.h module names
+src/entity.cpp,src/entity.h,module_pair,matching_header,matching .cpp/.h module names
+src/entityfrm.cpp,src/entityfrm.h,module_pair,matching_header,matching .cpp/.h module names
+src/entityfrm.h,src/entityfrm.ui,module_pair,matching_ui,matching .h/.ui Qt form names
+src/main.cpp,src/mainwindow.h,include,mainwindow.h,"#include ""mainwindow.h"""
+src/mainwindow.cpp,src/mainwindow.h,module_pair,matching_header,matching .cpp/.h module names
+src/mainwindow.h,src/mainwindow.ui,module_pair,matching_ui,matching .h/.ui Qt form names
+src/userpermissions.cpp,src/userpermissions.h,include,userpermissions.h,"#include ""userpermissions.h"""
+src/userpermissions.cpp,src/userpermissions.h,module_pair,matching_header,matching .cpp/.h module names
+src/userpermissions.h,src/dwsystem.h,include,dwsystem.h,"#include ""dwsystem.h"""
